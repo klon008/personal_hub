@@ -154,4 +154,22 @@ export const initialProjects: Project[] = [
     icon: "/icons/tl.webp",
     link: "https://web.archive.org/web/20220324010217/http://deeptrade.ru/",
   },
+  {
+    id: 18,
+    title: "flipper game",
+    description: "Мини-игра на логику",
+    category: ["Игры"],
+    date: "2026-01-09",
+    icon: "/icons/tl.webp",
+    link: "https://flipper-ruddy.vercel.app",
+  },
+  {
+    id: 19,
+    title: "SecurePass",
+    description: "Шифратор паролей",
+    category: ["Веб-приложение"],
+    date: "2026-01-01",
+    icon: "/icons/tl.webp",
+    link: "https://personal-pass.vercel.app",
+  },
 ];
