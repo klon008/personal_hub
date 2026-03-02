@@ -189,5 +189,14 @@ export const initialProjects: Project[] = [
     date: "2026-02-03",
     icon: "/icons/tl.webp",
     link: "https://klon008.github.io/farmer/",
+  },
+  {
+    id: 22,
+    title: "blackmagic_repair",
+    description: "Wordpress сайт по ремонту техники",
+    category: ["Веб-приложение"],
+    date: "2026-02-01",
+    icon: "/icons/tl.webp",
+    link: "https://klon008.github.io/blackmagic_repair/",
   }
 ];
