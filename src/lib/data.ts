@@ -174,11 +174,20 @@ export const initialProjects: Project[] = [
   },
   {
     id: 20,
-    title: "",
+    title: "solana",
     description: "проект по NFT-токену",
     category: ["Landing"],
     date: "2026-02-02",
     icon: "/icons/tl.webp",
     link: "https://klon008.github.io/solana/",
+  },
+  {
+    id: 21,
+    title: "pokerfarmer",
+    description: "Вёрстка, а в дальнейшем построение логики Laravel для проекта, предоставляющий софт на тематику Покера",
+    category: ["Landing"],
+    date: "2026-02-03",
+    icon: "/icons/tl.webp",
+    link: "https://klon008.github.io/farmer/",
   }
 ];
