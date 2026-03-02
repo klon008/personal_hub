@@ -172,4 +172,13 @@ export const initialProjects: Project[] = [
     icon: "/icons/tl.webp",
     link: "https://personal-pass.vercel.app",
   },
+  {
+    id: 20,
+    title: "",
+    description: "проект по NFT-токену",
+    category: ["Landing"],
+    date: "2026-02-02",
+    icon: "/icons/tl.webp",
+    link: "https://klon008.github.io/solana/",
+  }
 ];
