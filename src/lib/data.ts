@@ -198,5 +198,14 @@ export const initialProjects: Project[] = [
     date: "2026-02-01",
     icon: "/icons/tl.webp",
     link: "https://klon008.github.io/blackmagic_repair/",
-  }
+  },
+  {
+    id: 23,
+    title: "brief",
+    description: "Моя форма составления брифа на заказ",
+    category: ["Веб-приложение"],
+    date: "2026-07-24",
+    icon: "/icons/57abb751b80011f1b233ce6c072eca41_3.jpg",
+    link: "https://klon008.github.io/site-brief/"
+  },
 ];
